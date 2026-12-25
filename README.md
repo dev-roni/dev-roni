@@ -1,6 +1,6 @@
 # Hi 👋, I’m Roni Kumar Singha
 
-### Laravel Developer · PHP Backend Engineer · Bangladesh
+### Laravel Developer · PHP Backend Engineer · Full Stack Developer · Bangladesh
 
 I build business software with PHP and Laravel: admin dashboards, REST APIs, authentication systems and e-commerce platforms with live payments.
 
